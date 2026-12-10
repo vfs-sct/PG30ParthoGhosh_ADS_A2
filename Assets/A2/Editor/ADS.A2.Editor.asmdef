@@ -1,0 +1,14 @@
+{
+    "name": "ADS.A2.Editor",
+    "rootNamespace": "ADS.A2.EditorTools",
+    "references": ["ADS.A2"],
+    "includePlatforms": ["Editor"],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
